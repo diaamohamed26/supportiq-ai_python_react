@@ -1,16 +1,20 @@
-# React + Vite
+## Screenshots
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### 1. Public Homepage
 
-Currently, two official plugins are available:
+The SupportIQ AI landing page introduces the platform, its AI-powered customer support features, workflows, and customer experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![SupportIQ AI Homepage](screenshots/homepage.webp)
 
-## React Compiler
+### 2. Agent Dashboard
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The agent workspace provides an overview of support activity, assigned tickets, open conversations, and quick access to customer support tools.
 
-## Expanding the Oxlint configuration
+![SupportIQ AI Agent Dashboard](screenshots/agent-dashboard.webp)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Application Modules
+
+- **Public Website:** Home, About, Features, Solutions, Pricing, FAQ, and Contact.
+- **Customer Portal:** AI Chat, Tickets, Conversations, Knowledge Base, and Profile.
+- **Agent Workspace:** Dashboard, Inbox, Conversations, Tickets, Customers, and Knowledge Base.
+- **Admin Dashboard:** User Management, Analytics, AI Configuration, and System Settings.
